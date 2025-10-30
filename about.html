@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khatka - Visitor Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Lenis CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis/dist/style.css">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+<style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background-color: orangered;
+      overflow-x: hidden;
+      font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+    }
+    .company-name {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: left;
+      position: absolute; /* Position it within the parent */
+      top: 20px; /* Distance from the top */
+      left: 20px; /* Distance from the left */
+      color: white;
+      letter-spacing: -4px; /* Remove space between letters */
+    }
+    .colorChange{
+        color: orangered;
+    }
+    .workflow-title {
+        text-align: center;
+        font-weight: bold;
+        font-size: 2.5em;
+        color: orangered;
+        margin-bottom: 40px;
+    }
+    /* Navigation Bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: transparent;
+      padding: 10px 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      z-index: 10;
+    }
+    .nav-link {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 20px;
+      font-weight: bold;
+    }
+    .nav-link:hover{
+      /* text-decoration: underline; */
+      color: black;
+    }
+    #linkedinIcon {
+      color: black;
+      font-size: 20px;
+    }
+    #linkedinIcon:hover {
+      color: #0e76a8; /* LinkedIn Blue */
+    }
+
+    /* Section Styling */
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 80px;
+      width: 100%;
+    }
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      box-sizing: border-box;
+    }
+    section:nth-child(even) {
+      background-color: #201B1B;
+    }
+    section:nth-child(odd) {
+      background-color: #F9C471;
+    }
+
+    /* Text Content */
+    .content {
+      max-width: 50%;
+    }
+
+    h1,h2{
+        font-weight: bold;
+        font-size: 2.5em;
+    }
+    .colorChange{
+        font-weight: bold;
+        font-size: 2.5em;
+    }
+    
+    p,li{
+        color: white;
+    }
+
+    /* Images */
+    .image-container {
+      max-width: 40%;
+    }
+    .image-container img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    
+    .footer {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        background-color: #000;
+        color: #d9d9d9;
+        /* padding: 40px 20px; */
+        font-family: Arial, sans-serif;
+      }
+      
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        /* max-width: 1200px; */
+        margin: 0 auto;
+      }
+      
+      .footer-section {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px 20px;
+      }
+      
+      .footer-section h1 {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        letter-spacing: -4px;
+        
+      }
+
+      .footer-section h3 {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 1.2em;
+        margin-bottom: 10px;
+        
+      }
+
+      .author{
+        color: #F9C471;
+      }
+      .authorLove{
+        color: orangered;
+      }
+      
+      .footer-section p,
+      .footer-section ul {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 0.9em;
+        line-height: 1.6;
+      }
+      
+      .footer-section ul {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        list-style: none;
+      }
+      
+      .footer-section ul li a {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #d9d9d9;
+        text-decoration: none;
+      }
+      
+      .footer-section ul li a:hover {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #fff;
+      }
+      
+      
+      .social-icons a {
+        display: inline-block;
+        margin-right: 10px;
+      }
+      
+      .social-icons img {
+        width: 30px;
+      }
+      
+      .footer-bottom {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.8em;
+        padding-top: 20px;
+        border-top: 1px solid #333;
+        margin-top: 20px;
+      }
+      
+      .footer-bottom a {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #d9d9d9;
+        text-decoration: none;
+      }
+      
+      .footer-bottom a:hover {
+        color: #fff;
+      }
+
+      .colorChangeli{
+        color: orangered;
+      }
+
+
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div><h1 class="company-name">Khatka <span class="copyRight">&copy</span></h1>
+    </div>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="https://www.linkedin.com/in/aliyan-ahmed-naqvi" target="_blank" id="linkedinIcon" title="Visit LinkedIn Profile">
+        <i class="fab fa-linkedin"></i>
+    </a>
+  </nav>
+
+  <!-- Content -->
+  <div class="container" id="scroll-container">
+    <!-- Welcome Section -->
+    <section data-aos="fade-up">
+      <div class="content">
+
+        <p><span class="colorChange">Imagine</span> a world where the hassle of managing visitors is replaced with a seamless, secure, and efficient process. <strong>Khatka</strong> brings this vision to life as an innovative Visitor Management System (VMS), crafted to transform the way residential complexes, offices, and modern buildings handle visitor flow. </p>
+      
+        
+      </div>
+      <div class="image-container">
+        <img src="./public/images/img5.jpg" alt="Welcome">
+      </div>
+    </section>
+
+    <!-- Why Khatka Section -->
+    <section data-aos="fade-right">
+      <div class="content">
+        <h2 class="workflow-title">Why Choose Khatka?</h2>
+        <p>
+            <span class="colorChange">In</span> today’s fast-paced world, the need for a robust VMS has never been greater. Residential complexes and gated communities are particularly vulnerable to unauthorized entries, mismanagement, and inefficiencies in visitor handling. A simple, reliable solution like Khatka ensures that security is prioritized without sacrificing convenience.
+        </p>
+      </div>
+      <div class="image-container">
+        <img src="./public/images/img4.jpg" alt="Why Khatka">
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section data-aos="fade-left">
+      <div class="content">
+        <h2 class="workflow-title">Benefits</h2>
+        <ul>
+          <li><span class="colorChange">Visitors</span> Smooth Check-ins.</li>
+          <li><span class="colorChange">Hosts</span> Approval on the Go.</li>
+          <li><span class="colorChange">Admins</span> Centralized Management.</li>
+        </ul>
+      </div>
+      <div class="image-container">
+        <img src="./public/images/img3.jpg" alt="Benefits">
+      </div>
+    </section>
+
+    <!-- Security Section -->
+    <section data-aos="zoom-in">
+      <div class="content">
+        <h2 class="workflow-title">Security at Its Core</h2>
+        <p>
+           <span class="colorChange">We</span> understand that in today’s digital landscape, security is paramount. Khatka uses advanced encryption technologies like <strong>bcrypt</strong> to hash passwords, ensuring that user credentials remain secure and protected from malicious attacks. By adhering to industry best practices, we provide users with peace of mind, knowing that their data is safe.
+        </p>
+      </div>
+      <div class="image-container">
+        <img src="./public/images/img2.jpg" alt="Security">
+      </div>
+    </section>
+
+    <!-- Why Residential Complexes Need Khatka -->
+    <section data-aos="zoom-in">
+        <div class="content">
+          <h2 class="workflow-title">Why Residential Complexes Need Khatka</h2>
+          <p>
+            <span class="colorChange">In</span> gated communities, maintaining the balance between security and accessibility is a constant challenge.
+          </p>
+          <ul>
+            <li><strong class="colorChangeli">Prevent Unauthorized Access:</strong> Ensure only verified visitors can enter.</li>
+            <li><strong class="colorChangeli">Streamline Visitor Flow:</strong> Save time for residents and their guests.</li>
+            <li><strong class="colorChangeli">Improve Reputation:</strong> Present your community as secure and forward-thinking.</li>
+          </ul>
+        </div>
+        <div class="image-container">
+          <img src="./public/images/img2.jpg" alt="Security">
+        </div>
+      </section>
+
+    <!-- Call-to-Action -->
+    <section data-aos="flip-up">
+      <div class="content">
+        <h2 class="workflow-title">Join Khatka Today</h2>
+        <p>
+            <span class="colorChange">By</span> choosing Khatka, you’re not just investing in a system—you’re embracing a smarter, safer, and more efficient way of managing your space. Let Khatka redefine your visitor management experience and give your community the edge it deserves.
+        </p>
+      </div>
+      <div class="image-container">
+        <img src="./public/images/img1.jpg" alt="Join Khatka">
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-section">
+        <h1>Khatka</h1>
+        <p>Effortless Check-ins, Streamlined Access.</p>
+      </div>
+  
+  
+      <div class="footer-section author">
+        <h3>Made by Aliyan Ahmed with <span class="authorLove">♡</span></h3>
+        
+      </div>
+  
+      
+  
+      <div class="footer-section">
+        <h3>Connect with us</h3>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/aliyan-ahmed-naqvi/"><img src="./public/images/linkedin.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+        <p>&copy; 2025 Khatka</p>
+      <p><a href="#">Privacy Policy</a> | <a href="#">Cookie Policy</a></p>
+    </div>
+  </footer>
+
+
+  <!-- AOS JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+  <!-- Lenis JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.0.3/dist/lenis.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init();
+
+    // Initialize Lenis for smooth scrolling
+    const lenis = new Lenis({
+      duration: 1.5,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+    });
+
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+    requestAnimationFrame(raf);
+  </script>
+</body>
+</html>

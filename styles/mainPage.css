@@ -1,0 +1,827 @@
+
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+    }
+
+.page1{
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+}
+
+    .left {
+      flex: 1;
+      background-color: #fac671;
+      color: #201c1c;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      position: relative; /* Enable positioning for child elements */
+    }
+    .leftOrangeRed {
+        flex: 1;
+        background-color: orangered;
+        color: #201c1c;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+        position: relative; /* Enable positioning for child elements */
+      }
+    .company-name {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: left;
+      position: absolute; /* Position it within the parent */
+      top: 20px; /* Distance from the top */
+      left: 20px; /* Distance from the left */
+      color: black;
+      letter-spacing: -4px; /* Remove space between letters */
+    }
+    .hero-text {
+
+            font-size: 3.5rem;
+            font-weight: bold;
+            text-align: left;
+            position: absolute;
+            top: 280px;
+            left: 20px;
+            line-height: 1; /* Adjust this value to control the space between lines */
+            letter-spacing: -1px; /* Remove space between letters */
+          
+    }
+
+    .hero-textUpdated {
+
+        font-size: 2rem;
+        font-weight: bold;
+        text-align: left;
+        position: absolute;
+        top: 280px;
+        left: 20px;
+        line-height: 1; /* Adjust this value to control the space between lines */
+        letter-spacing: -4px; /* Remove space between letters */
+        color: white;
+    }
+
+    .small-text {
+      font-size: 1rem;
+      font-weight: bold;
+      text-align: left;
+      /*margin: 60px 0 40px; Add additional margin for spacing */
+      position: absolute; /* Position it within the parent */
+      
+      bottom: 20px; /* Distance from the top */
+      left: 20px; /* Distance from the left */
+    }
+    .right {
+      flex: 1;
+      background-color: #201c1c;
+      color: #201c1c;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .colorChange{
+        color: orangered;
+    }
+    .colorChangeBlack{
+        color: black;
+    }
+
+    .copyRight{
+        font-size: 1rem;
+    }
+  
+    .right {
+        flex: 1;
+        background-color: #201c1c;
+        color: #201c1c;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      
+      button {
+        background-color: #476A6F;
+        color: #201B1B;
+        font-size: 1.2rem;
+        font-weight: bold;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 8px;
+        margin: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 10px; /* Space between icon and text */
+      }
+      
+      /* Hover animation */
+      button:hover {
+        background-color: #ff7f50;
+        transform: translateY(-5px); /* Slight lift effect */
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      }
+      
+      /* Focus effect */
+      button:focus {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(255, 127, 80, 0.5); /* Subtle focus outline */
+      }
+      
+      /* Icon animation */
+      button i {
+        font-size: 1.4rem;
+        transition: transform 0.3s ease;
+      }
+      
+      /* Rotate icon on hover */
+      button:hover i {
+        transform: rotate(360deg); /* Icon rotation */
+      }
+      
+      /* Button animation when clicking */
+      button:active {
+        transform: scale(0.98); /* Slightly shrink the button when clicked */
+      }
+      
+      /* Button variations */
+      #visitorButton {
+        background-color: #F9C471;
+      }
+      
+      #hostButton {
+        background-color: #F9C471;
+      }
+      
+      #adminButton {
+        background-color: #F9C471;
+      }
+      
+      #about {
+        background-color: #01BAEF;
+        background-color: orangered;
+      }
+      
+      /* Button hover variations */
+      #visitorButton:hover {
+        background-color: #F9C471;
+        color: orangered;
+      }
+      
+      #hostButton:hover {
+        background-color: #F9C471;
+        color: orangered;
+      }
+      
+      #adminButton:hover {
+        background-color: #F9C471;
+        color: orangered;
+      }
+      
+      #about:hover {
+        background-color: #F9C471;
+        color: orangered;
+      }
+
+
+
+
+      .content {
+        margin: 20px;
+        padding: 20px;
+        border: 1px solid #ddd;
+        /* background-color: #f9f9f9; */
+        border-radius: 8px;
+        color: white;
+      }
+  
+      .content h2 {
+        margin-top: 0;
+        color: orangered;
+      }
+
+
+      
+
+      .page2{
+        /* background-color: black; */
+        
+        margin: 0;
+        display: flex;
+        height: 100vh;
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+    }
+
+    .background-div {
+        background-image: url('../public/images/img7.jpg');
+        background-size: cover;  /* Ensures the image covers the whole div */
+        background-position: center;  /* Centers the image */
+        width: 100%;  /* Optional: Adjust width */
+        /* height: 500px;  Optional: Adjust height */
+      }
+
+
+
+
+
+
+
+
+    .workflow-container {
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 20px;
+    }
+    .workflow-title {
+        text-align: center;
+        font-weight: bold;
+        font-size: 2.5em;
+        color: #F9C471;
+        margin-bottom: 40px;
+    }
+    .steps-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    .step-card {
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 12px;
+        width: 100px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .step-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+    }
+    .step-icon {
+        font-size: 2em;
+        color: #F9C471;
+        margin-bottom: 10px;
+    }
+    .step-title {
+        font-size: 0.8em;
+        margin-top: 5px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+    .step-description {
+        font-size: 0.65em;
+        line-height: 1.6em;
+        color: #555;
+    }
+    .arrow {
+        font-size: 3em;
+        color: #F9C471;
+        text-align: center;
+        margin: 20px auto;
+        animation: bounce 1s infinite;
+    }
+    @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+    @media (max-width: 768px) {
+        .steps-container {
+            flex-direction: column;
+        }
+        .arrow {
+            font-size: 2em;
+        }
+    }
+
+
+
+
+    .page3{
+        margin: 0;
+        display: flex;
+        height: 100vh;
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+    }
+
+
+
+    .footer {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        background-color: #000;
+        color: #d9d9d9;
+        /* padding: 40px 20px; */
+        font-family: Arial, sans-serif;
+      }
+      
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        /* max-width: 1200px; */
+        margin: 0 auto;
+      }
+      
+      .footer-section {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px 20px;
+      }
+      
+      .footer-section h1 {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        letter-spacing: -4px;
+        
+      }
+
+      .footer-section h3 {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 1.2em;
+        margin-bottom: 10px;
+        
+      }
+
+      .author{
+        color: #F9C471;
+      }
+      .authorLove{
+        color: orangered;
+      }
+      
+      .footer-section p,
+      .footer-section ul {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        font-size: 0.9em;
+        line-height: 1.6;
+      }
+      
+      .footer-section ul {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        list-style: none;
+      }
+      
+      .footer-section ul li a {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #d9d9d9;
+        text-decoration: none;
+      }
+      
+      .footer-section ul li a:hover {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #fff;
+      }
+      
+      
+      .social-icons a {
+        display: inline-block;
+        margin-right: 10px;
+      }
+      
+      .social-icons img {
+        width: 30px;
+      }
+      
+      .footer-bottom {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.8em;
+        padding-top: 20px;
+        border-top: 1px solid #333;
+        margin-top: 20px;
+      }
+      
+      .footer-bottom a {
+        font-family: 'Montserrat', sans-serif; /* Apply Montserrat as the default font */
+        color: #d9d9d9;
+        text-decoration: none;
+      }
+      
+      .footer-bottom a:hover {
+        color: #fff;
+      }
+
+
+
+
+
+      .signup-container {
+        color: white;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        max-width: 400px;
+        width: 100%;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 1rem;
+        color: white;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+        padding: 0.75rem;
+        font-size: 1rem;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        width: 100%;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+        border-color: orangered;
+        outline: none;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+    }
+
+    button {
+        padding: 0.75rem;
+        font-size: 1rem;
+        border: none;
+        border-radius: 5px;
+        background-color: orangered;
+        color: #fff;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        align-self: center;
+    }
+
+    button:hover {
+        background-color: orangered;
+    }
+
+    .link {
+        margin-top: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .link a {
+        color: orangered;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .link a:hover {
+        color: orangered;
+    }
+
+    .back-button {
+        margin-top: 1rem;
+        background: #F9C471;
+        color: #fff;
+        font-size: 0.9rem;
+        align-self: center;
+    }
+
+    .back-button:hover {
+        background-color: #F9C471;
+        color: orangered;
+    }
+
+
+
+
+
+
+/* Input Fields */
+select {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Input and Dropdown Focus Styles */
+select:focus {
+    border-color: orangered;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+/* Dropdown Styling */
+.form-container select {
+    appearance: none;
+    background: #f9f9f9 url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140"><polygon points="70,140 0,0 140,0" style="fill: orangered"/></svg>') no-repeat right 0.75rem center;
+    background-size: 1rem;
+    cursor: pointer;
+}
+
+
+/* Dropdown Hover */
+select:hover {
+    background-color: #f1f1f1;
+}
+
+
+
+
+
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background: transparent;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Section */
+.dashboard-container h2 {
+    font-size: 1.8rem;
+    color: #F9C471;
+    margin-bottom: 20px;
+}
+
+/* Host Details */
+.host-details {
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.host-details p {
+    font-size: 0.95rem;
+    margin: 5px 0;
+}
+
+.host-details strong {
+    color: orangered;
+}
+
+/* Logout Button */
+.logout {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.logout-button {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #dc3545;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.logout-button:hover {
+    background: #c82333;
+}
+
+/* Visitor Requests Table */
+.visitor-requests {
+    overflow-x: auto;
+}
+
+.visitor-requests h3 {
+    font-size: 1.4rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.visitor-requests table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.visitor-requests table thead tr {
+    background: #F9C471;
+    color: #ffffff;
+}
+
+.visitor-requests table th, .visitor-requests table td {
+    color: white;
+    text-align: left;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-size: 0.95rem;
+}
+
+.visitor-requests table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+
+
+/* Form inside table for actions */
+.visitor-requests select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: #ffffff;
+    font-size: 0.95rem;
+    margin-right: 10px;
+}
+
+.visitor-requests button {
+    padding: 8px 12px;
+    background: orangered;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.visitor-requests button:hover {
+    background: black;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 15px;
+    }
+
+    .visitor-requests table th, .visitor-requests table td {
+        padding: 8px;
+        font-size: 0.85rem;
+    }
+
+    .visitor-requests select, .visitor-requests button {
+        font-size: 0.85rem;
+        padding: 6px;
+    }
+}
+
+
+/* Apply to the container */
+.container {
+    border: 2px solid white; /* Adjust border as per your design */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px; /* Adjust width to fit your design */
+    margin: auto;
+    background-color: transparent; /* Match your dark theme */
+  }
+  
+  /* Apply to the form inputs */
+  .container input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%; /* Ensure inputs stretch within the container */
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid white; /* Ensure border visibility */
+    border-radius: 5px;
+    background-color: black; /*Match theme */
+    color: white; /* Ensure text visibility */
+    box-sizing: border-box; /* Include padding in width */
+  }
+  
+  /* Add styling to the button */
+  .container button {
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .container button:hover {
+    background-color: darkred;
+  }
+
+
+  .page{
+    background-color: orangered;
+  }
+
+  .page table td{
+    color: black;
+  }
+
+  .page tr{
+    color: black;
+  }
+
+
+
+
+  
+.logoutVisitor-button {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: #201B1B;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.logoutVisitor-button:hover {
+    background: #F9C471;
+}
+
+.VisitorDash2{
+    color: #201B1B;
+
+
+}
+
+
+.contentAbout{
+    color: black;
+
+}
+
+
+
+
+.curvy-bottom {
+    width: 300px;
+    height: 200px;
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+    position: relative;
+}
+
+.curvy-bottom::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+    height: 20px;
+    border-radius: 0 0 50% 50%;
+    border: 2px solid white;
+    z-index: -1;
+}
+
+
+
+.zigzag {
+    width: 100%;
+    height: 200px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+    clip-path: polygon(0% 100%, 10% 80%, 20% 100%, 30% 80%, 40% 100%, 50% 80%, 60% 100%, 70% 80%, 80% 100%, 90% 80%, 100% 100%);
+}
+
+.arrow-div {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 50% 100%, 0% 50%);
+    /* margin: 50px auto; */
+}
+
+.toplefttrapezoid {
+    /* clip-path: polygon(50% 100%, 100% 0, 0 0); Shape the div into an inverted trapezoid */
+    border-top-left-radius: 50px; /* Curvy top-left corner */
+    border-top-right-radius: 50px; 
+}
+.bottomrighttrapezoid {
+    /* clip-path: polygon(50% 100%, 100% 0, 0 0); Shape the div into an inverted trapezoid */
+    border-bottom-left-radius: 50px; /* Curvy top-left corner */
+    border-bottom-right-radius: 50px; 
+}
+
+.pageContainer{
+    background-color: #F9C471;
+}
